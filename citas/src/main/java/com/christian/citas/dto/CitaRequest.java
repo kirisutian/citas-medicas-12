@@ -21,7 +21,7 @@ public record CitaRequest(
 
         @Schema(
                 description = "Fecha y hora programada para la cita. Debe ser una fecha y hora actual o futura",
-                example = "25/09/2026 10:30",
+                example = "25/09/2028 10:30",
                 type = "string",
                 format = "date-time"
         )
